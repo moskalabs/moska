@@ -1,0 +1,32 @@
+{
+  "name": "example-cli",
+  "version": "2.5.0",
+  "description": "A CLI tool example for testing moska",
+  "bin": {
+    "example-cli": "./bin/cli.js",
+    "xcli": "./bin/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "start": "node bin/cli.js"
+  },
+  "keywords": ["cli", "tool", "command-line"],
+  "author": "Jane Developer <jane@example.com>",
+  "license": "Apache-2.0",
+  "repository": "https://github.com/example/cli-tool",
+  "homepage": "https://example-cli.dev",
+  "bugs": "https://github.com/example/cli-tool/issues",
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  },
+  "dependencies": {
+    "commander": "^11.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "jest": "^29.0.0",
+    "@types/node": "^20.0.0"
+  }
+}
